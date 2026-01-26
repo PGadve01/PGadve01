@@ -8,7 +8,7 @@
 
 ## 💡 About Me
 
-I specialize in crafting clean, responsive web interfaces and simplifying complex technical ideas for collaborative teams. My work bridges engineering with design thinking—whether it’s building gesture-based interfaces, exploring AI-driven tools.
+I specialize in crafting clean, responsive web interfaces and simplifying complex technical ideas for collaborative teams. My work bridges engineering with design thinking whether it’s building gesture-based interfaces, exploring AI-driven tools.
 
 I believe in making technology understandable and meaningful, especially for beginners and interdisciplinary teams.
 
