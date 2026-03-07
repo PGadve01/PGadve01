@@ -40,9 +40,8 @@ I believe in making technology understandable and meaningful, especially for beg
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)  
-- 📁 [Portfolio](https://your-portfolio-link.com)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile) 
 - 📧 Email: pranigadve@gmail.com
-
+- 📱 Contact No. +91 9322635471
 ---
 
