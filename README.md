@@ -9,9 +9,10 @@ I am a Graduate **Bachelor of Engineering in Computer Science and Design** from 
 
 ## 🚀 Technical Expertise
 
+* **AI Tools:** Google AI Studio, Claude, Chatgpt.
 * **Technologies & Frameworks:** ReactJS, Tailwind CSS, Docker, Linux, Shell Scripting, Git, GitHub, AWS (in progress), Figma
 * **Languages & Core Stacks:** Mongo, Express, React, Node (MERN)
-* **Databases:** MongoDB
+* **Databases:** MongoDB, MySQL
 * **Core Concepts:** CI/CD, Agile/SDLC, Data Structures & Algorithms (DSA), OOP, Operating Systems, Computer Networks, DBMS
 
 ---
@@ -28,13 +29,15 @@ I am a Graduate **Bachelor of Engineering in Computer Science and Design** from 
 
 ## 📁 Key Engineering Projects
 
-### 🐋 **Three-Tier Task Manager**
-* **Overview:** A web application engineered using a complete three-tier architecture (frontend, backend/API, and database layers).
-* **Tech Stack:** Three-Tier Architecture, REST API, Database Layer, Frontend Integration
+
 
 ### 🤖 **AI Interviewer - Documentation & Requirements Engineering**
 * **Overview:** Final year project managing end-to-end technical documentation (SRS, Test Cases) and all UML diagrams (DFD, Use Case, Class, Sequence, Activity, Component, Deployment) for a mock interview platform.
 * **Impact:** Filed software copyright registration with the Copyright Office, Government of India, and co-authored an IEEE-indexed journal paper.
+
+### 🐋 **Three-Tier Task Manager**
+* **Overview:** A web application engineered using a complete three-tier architecture (frontend, backend/API, and database layers).
+* **Tech Stack:** Three-Tier Architecture, REST API, Database Layer, Frontend Integration
 
 ### 💻 **Frontend Suite**
 * **Overview:** Built and deployed four responsive front-end projects including FinanceUI, Sintec Construction, Trio, and Alibaba web mockups using Git/GitHub for version control.
