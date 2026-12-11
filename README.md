@@ -62,8 +62,8 @@ I am a Graduate **Bachelor of Engineering in Computer Science and Design** from 
 
 ## 📫 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile) 
-- 📧 Email: pranigadve@gmail.com
-- 📱 Contact No. +91 9322635471
+- 💼 [LinkedIn](www.linkedin.com/in/pranit-gadave-bb7bb2233) 
+- 📧 Email: pranigadvepg4work@gmail.com
+- 📱 Contact No. +91 9604443040
 ---
 
